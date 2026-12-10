@@ -12,5 +12,7 @@ About the developer
 
 Rosh Rehman spent nine years studying music, through graduation and a diploma, then took a one-year diploma in technology. She is currently memorising the Quran. Noorul Quran came out of that path.
 
+Her aim is to bring everyone along, in tech and in humanity alike.
+
 Developer: Rosh Rehman
 Contact: nooreeqalb@gmail.com
